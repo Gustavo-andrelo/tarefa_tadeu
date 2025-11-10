@@ -9,7 +9,7 @@ app.use(express.json());
 
 // Conexão com o MongoDB
 mongoose.connect(process.env.MONGO_URI)
-.then(() => console.log("MongoDB conectado com sucesso!"))
+.then(() => console.log("MongoDB conectado com Sucesso!"))
 .catch(err => console.error("Erro ao conectar no MongoDB:", err));
 
 // Rotas de Cadastros (CRUDs)
